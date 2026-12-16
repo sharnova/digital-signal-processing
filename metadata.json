@@ -1,0 +1,6 @@
+{
+  "name": "SIGNALVERSE",
+  "description": "Where Mathematics Becomes Sound — Interactive digital signal processing lab featuring Fourier transforms, digital filtering, SNR diagnostics, DSP pipelines, live microphone analysis, and an AI Math Tutor.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
